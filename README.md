@@ -1,34 +1,19 @@
-<p align="center">
-Welcome to my github page! 👋 
-</p>
-<p align="center">
-👨🏻‍💻 &nbsp;About Me
-</p>
+# Hi, I’m Thiago Macedo 👋
 
-- ⚡ I'm a developer with 22 years of experience currently living in Brazil. 
-- 🔭 I'm working as a Developer and contributing to frontend and backend for building desktop/web/mobile applications.
-- 📫 How to reach me: &nbsp; [![Linkedin Badge](https://img.shields.io/badge/-thiagoamacedodev-blue?style=flat&logo=Linkedin&logoColor=white)](https://www.linkedin.com/in/thiagoamacedodev)
+I’m a software developer based in Brazil. Over the past two decades, I’ve built desktop, web, and mobile applications. These days, I spend most of my time building web products, connecting systems through APIs, and automating repetitive work.
 
----
+I like following a project all the way from the first prototype to the server it runs on. That usually means working with **PHP and Laravel**, **TypeScript and Node.js**, or **Python**, then deploying on **Linux** with **Docker** and **PostgreSQL**.
 
-### 🛠 &nbsp;Languages and Tools :
+## What I’m building in the open
 
-<p>
-<img src="https://github.com/devicons/devicon/blob/master/icons/javascript/javascript-original.svg"  title="JavaScript"  alt="JavaScript"  width="40"  height="40"/>&nbsp;
-<img src="https://github.com/devicons/devicon/blob/master/icons/typescript/typescript-original.svg"  title="TypeScript"  alt="TypeScript"  width="40"  height="40"/>&nbsp;
-<img src="https://github.com/devicons/devicon/blob/master/icons/nodejs/nodejs-original-wordmark.svg"  title="NodeJS"  alt="NodeJS"  width="40"  height="40"/>&nbsp;
-<img src="https://github.com/devicons/devicon/blob/master/icons/react/react-original-wordmark.svg"  title="React"  alt="React"  width="40"  height="40"/>&nbsp;
-<img src="https://github.com/devicons/devicon/blob/master/icons/php/php-original.svg"  title="Php"  **alt="Php"  width="40"  height="40"/>&nbsp;
-<img src="https://github.com/devicons/devicon/blob/master/icons/laravel/laravel-original-wordmark.svg"  title="Laravel"  **alt="Laravel"  width="40"  height="40"/>&nbsp;
-<img src="https://github.com/devicons/devicon/blob/master/icons/css3/css3-plain-wordmark.svg"  title="CSS3"  alt="CSS"  width="40"  height="40"/>&nbsp;
-<img src="https://github.com/devicons/devicon/blob/master/icons/html5/html5-original.svg"  title="HTML5"  alt="HTML"  width="40"  height="40"/>&nbsp;
-<img src="https://github.com/devicons/devicon/blob/master/icons/mysql/mysql-original-wordmark.svg"  title="MySQL"  alt="MySQL"  width="40"  height="40"/>&nbsp;
-<img src="https://github.com/devicons/devicon/blob/master/icons/git/git-original-wordmark.svg"  title="Git"  **alt="Git"  width="40"  height="40"/>&nbsp;
-<img src="https://github.com/devicons/devicon/blob/master/icons/amazonwebservices/amazonwebservices-plain-wordmark.svg"  title="AWS"  alt="AWS"  width="40"  height="40"/>&nbsp;
+### [No Quest Left](https://noquestleft.com)
 
-</p>
+I love the clear direction of story-driven games. When I play an open-world RPG, I want to know where to go next and what I might miss if I finish the chapter. I also want to avoid spoilers. Opening a dozen wiki tabs usually ruins that last part.
+
+So I built a guide I can keep open on my phone while I play. It shows the next stop on a map, lets me check off side quests, and flags unfinished tasks before I move on. Players can use it as guests, sync progress across devices, or host their own copy.
+
+[Try the guides](https://noquestleft.com) · [Explore the source](https://github.com/noquestleft/noquestleft) · [Contribute](https://github.com/noquestleft/noquestleft/blob/main/CONTRIBUTING.md)
 
 ---
 
-### 🔥 &nbsp; My Stats :
-[![GitHub Streak](https://streak-stats.demolab.com?user=thiagoamacedo&theme=dracula&date_format=j%20M%5B%20Y%5D)](https://git.io/streak-stats)
+[Connect with me on LinkedIn](https://www.linkedin.com/in/thiagoamacedodev/)
